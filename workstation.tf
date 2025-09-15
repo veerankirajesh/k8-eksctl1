@@ -71,3 +71,4 @@ data "aws_ami" "Centos-8" {
   }
 }
 
+
